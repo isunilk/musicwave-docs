@@ -33,7 +33,7 @@ Knowing a song's key matters for:
 
 ## How to use the BPM & Key Finder
 
-1. Go to [musicwave.ai](https://musicwave.ai)
+1. Go to [musicwave.ai](https://www.musicwave.ai)
 2. Click **BPM & Key Finder**
 3. Upload an audio file (MP3, WAV, FLAC, M4A)
 4. Wait 5-15 seconds for analysis
@@ -205,4 +205,4 @@ Beyond music production, the BPM & Key Finder helps with:
 * [Lyrics Generator](lyrics-generator.md) — create lyrics for new songs
 * [Generate Your First AI Song](../ai-music-generation/generate-first-song.md)
 
-[Try MusicWave's BPM & Key Finder free →](https://musicwave.ai)
+[Try MusicWave's BPM & Key Finder free →](https://www.musicwave.ai)

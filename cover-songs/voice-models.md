@@ -150,4 +150,4 @@ This is the safest legal route — your voice is yours to use.
 * [Creating Cover Songs Ethically](creating-ethically.md) — Legal and ethical guide
 * [Stem Splitter Guide](../tools/stem-splitter.md) — Separating vocals from instrumentals
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

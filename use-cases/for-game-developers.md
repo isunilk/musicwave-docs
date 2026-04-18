@@ -282,7 +282,7 @@ Check MusicWave's terms of service for specific commercial use details.
 
 ## Recommended tools
 
-* [Music Generator](https://musicwave.ai) — Create custom tracks
+* [Music Generator](https://www.musicwave.ai) — Create custom tracks
 * [Stem Splitter](../tools/stem-splitter.md) — Separate for layered music systems
 * [BPM Finder](../tools/bpm-key-finder.md) — Match tempo across tracks
 * [Lyrics Generator](../tools/lyrics-generator.md) — For songs in your game
@@ -296,4 +296,4 @@ Check MusicWave's terms of service for specific commercial use details.
 
 Generate your game's main theme in under 10 minutes.
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

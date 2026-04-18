@@ -17,4 +17,4 @@ Start with [What is MusicWave?](getting-started/what-is-musicwave.md) or jump st
 
 ## Try MusicWave
 
-Ready to create AI music? [Sign up free at musicwave.ai →](https://musicwave.ai)
+Ready to create AI music? [Sign up free at musicwave.ai →](https://www.musicwave.ai)

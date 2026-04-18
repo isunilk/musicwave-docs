@@ -76,7 +76,7 @@ For deep prompting strategies, see [Best Prompts for AI Music](../ai-music-gener
 The fastest way to understand MusicWave is to try it:
 
 1. Read the [Quick Start Guide](quick-start-guide.md)
-2. [Sign up free at musicwave.ai](https://musicwave.ai)
+2. [Sign up free at musicwave.ai](https://www.musicwave.ai)
 3. Generate your first song in under 2 minutes
 
 ## Next steps
@@ -85,4 +85,4 @@ The fastest way to understand MusicWave is to try it:
 * [Best Prompts for AI Music](../ai-music-generation/best-prompts.md) — Learn the prompting techniques that produce the best results
 * [Use Cases for YouTubers](../use-cases/for-youtubers.md) — Workflow for content creators
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

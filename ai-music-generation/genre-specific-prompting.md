@@ -217,4 +217,4 @@ R&B benefits from production era references and vocal direction.
 * [Best Prompts for AI Music](best-prompts.md) — General prompting strategy
 * [Generate Your First AI Song](generate-first-song.md) — Step-by-step tutorial
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

@@ -211,4 +211,4 @@ Less is usually more. Trust the AI's output and add only what's needed.
 * [Creating Cover Songs Ethically](creating-ethically.md) — Legal considerations
 * [Stem Splitter Guide](../tools/stem-splitter.md) — Source separation
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

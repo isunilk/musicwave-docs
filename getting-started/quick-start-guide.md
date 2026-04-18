@@ -4,7 +4,7 @@ This guide gets you from signup to your first generated song in under 5 minutes.
 
 ## Step 1: Create your account
 
-1. Go to [musicwave.ai](https://musicwave.ai)
+1. Go to [musicwave.ai](https://www.musicwave.ai)
 2. Click **Sign Up**
 3. Use Google login or email
 4. Verify your email if required
@@ -100,4 +100,4 @@ Once generated, you can:
 * [Genre-Specific Prompting](../ai-music-generation/genre-specific-prompting.md) — Templates for each genre
 * [Lyrics Generator](../tools/lyrics-generator.md) — Add AI-written lyrics to your songs
 
-Ready for more? [Try MusicWave free →](https://musicwave.ai)
+Ready for more? [Try MusicWave free →](https://www.musicwave.ai)

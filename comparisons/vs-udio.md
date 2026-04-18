@@ -167,11 +167,11 @@ Both are accessible. MusicWave has a slightly steeper learning curve due to more
 
 ## Try MusicWave free
 
-Compare both for yourself. [Sign up for MusicWave free](https://musicwave.ai) and run the same prompts against both platforms.
+Compare both for yourself. [Sign up for MusicWave free](https://www.musicwave.ai) and run the same prompts against both platforms.
 
 ## Related comparisons
 
 * [MusicWave vs Suno](vs-suno.md)
 * [MusicWave vs Riffusion](vs-riffusion.md)
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

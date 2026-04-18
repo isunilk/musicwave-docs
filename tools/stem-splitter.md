@@ -28,7 +28,7 @@ Separated stems open up creative and practical possibilities:
 
 ## How to use the Stem Splitter
 
-1. Go to [musicwave.ai](https://musicwave.ai)
+1. Go to [musicwave.ai](https://www.musicwave.ai)
 2. Click **Stem Splitter**
 3. Upload your audio file
 4. Choose splitting mode (2-stem, 4-stem, or 5-stem)
@@ -213,4 +213,4 @@ Check copyright before using split stems in published content.
 * [Voice Models](../cover-songs/voice-models.md) — apply new vocals to instrumentals
 * [Audio Quality Optimization](../cover-songs/audio-quality.md) — post-processing tips
 
-[Try MusicWave's Stem Splitter free →](https://musicwave.ai)
+[Try MusicWave's Stem Splitter free →](https://www.musicwave.ai)

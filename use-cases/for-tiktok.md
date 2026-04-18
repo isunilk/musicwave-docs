@@ -209,7 +209,7 @@ If you're a brand or advertiser:
 
 ## Recommended tools
 
-* [Music Generator](https://musicwave.ai) — Create custom tracks
+* [Music Generator](https://www.musicwave.ai) — Create custom tracks
 * [Lyrics Generator](../tools/lyrics-generator.md) — For songs you'll perform
 * [Stem Splitter](../tools/stem-splitter.md) — Remix and create variations
 * [BPM Finder](../tools/bpm-key-finder.md) — Sync edits to music
@@ -224,4 +224,4 @@ If you're a brand or advertiser:
 
 Generate your first TikTok track in under 2 minutes.
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

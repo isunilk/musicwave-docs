@@ -113,6 +113,6 @@ If MusicWave feels slow on your device:
 
 ## Need help?
 
-If you encounter system-related issues, see our [Troubleshooting & FAQ](../troubleshooting.md) page or [contact support](https://musicwave.ai).
+If you encounter system-related issues, see our [Troubleshooting & FAQ](../troubleshooting.md) page or [contact support](https://www.musicwave.ai).
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

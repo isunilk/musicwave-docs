@@ -183,7 +183,7 @@ Pick a sonic palette and stick with it — viewers come to associate certain mus
 
 ## Recommended tools
 
-* [Music Generator](https://musicwave.ai) — Main creation tool
+* [Music Generator](https://www.musicwave.ai) — Main creation tool
 * [Stem Splitter](../tools/stem-splitter.md) — Get instrumental versions
 * [BPM Finder](../tools/bpm-key-finder.md) — Match tempos across edits
 * [Lyrics Generator](../tools/lyrics-generator.md) — Songs for music videos
@@ -198,4 +198,4 @@ Pick a sonic palette and stick with it — viewers come to associate certain mus
 
 Generate your first YouTube background track in under 2 minutes.
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

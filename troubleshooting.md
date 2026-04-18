@@ -364,4 +364,4 @@ Include in your support request:
 * [Quick Start Guide](getting-started/quick-start-guide.md)
 * [Glossary of AI Music Terms](glossary.md)
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

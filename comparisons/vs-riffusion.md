@@ -179,11 +179,11 @@ Check each platform's current terms. Both support commercial use under certain c
 
 ## Try MusicWave free
 
-Compare both yourself. [Sign up for MusicWave free](https://musicwave.ai) to test on your specific music needs.
+Compare both yourself. [Sign up for MusicWave free](https://www.musicwave.ai) to test on your specific music needs.
 
 ## Related comparisons
 
 * [MusicWave vs Suno](vs-suno.md)
 * [MusicWave vs Udio](vs-udio.md)
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

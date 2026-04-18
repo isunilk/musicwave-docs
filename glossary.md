@@ -249,4 +249,4 @@ The visual representation of an audio signal showing amplitude over time.
 * [Best Prompts for AI Music](ai-music-generation/best-prompts.md)
 * [Tools Documentation](tools/bpm-key-finder.md)
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

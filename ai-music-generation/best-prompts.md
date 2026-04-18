@@ -181,4 +181,4 @@ You can reuse these as starting points for future generations.
 * [Generate Your First AI Song](generate-first-song.md) — Practice the basics
 * [Lyrics Generator](../tools/lyrics-generator.md) — Pair with AI lyrics
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

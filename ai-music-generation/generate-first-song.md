@@ -6,7 +6,7 @@ This tutorial walks you through generating your first AI song with MusicWave, fr
 
 You'll need:
 
-* A free MusicWave account ([sign up here](https://musicwave.ai))
+* A free MusicWave account ([sign up here](https://www.musicwave.ai))
 * A song idea or genre in mind
 * About 5 minutes
 
@@ -157,4 +157,4 @@ Now that you've generated your first song:
 * [Genre-Specific Prompting](genre-specific-prompting.md) — Templates for specific genres
 * [Stem Splitter Guide](../tools/stem-splitter.md) — Separate your generated track into instruments
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

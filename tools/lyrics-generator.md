@@ -17,7 +17,7 @@ You can use the generated lyrics directly or as inspiration to write your own.
 
 ## How to use it
 
-1. Go to [musicwave.ai](https://musicwave.ai)
+1. Go to [musicwave.ai](https://www.musicwave.ai)
 2. Click **Lyrics Generator**
 3. Enter your prompt (theme, mood, genre)
 4. Choose options (length, structure, language)
@@ -232,4 +232,4 @@ Once you have lyrics:
 * [Best Prompts for AI Music](../ai-music-generation/best-prompts.md)
 * [Voice Model Selection Guide](../cover-songs/voice-models.md)
 
-[Try MusicWave's Lyrics Generator free →](https://musicwave.ai)
+[Try MusicWave's Lyrics Generator free →](https://www.musicwave.ai)

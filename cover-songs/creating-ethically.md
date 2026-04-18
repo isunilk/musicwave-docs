@@ -139,4 +139,4 @@ If you're unsure whether your cover is ethical or legal:
 
 AI cover songs are exciting, but the technology is moving faster than the law. Use this power responsibly. The choices you make affect both you and the artists whose work inspires you.
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

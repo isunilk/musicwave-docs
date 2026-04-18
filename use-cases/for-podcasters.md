@@ -205,7 +205,7 @@ This 25-piece library covers most episodes without generating new music every ti
 
 ## Recommended tools
 
-* [Music Generator](https://musicwave.ai) — Create custom tracks
+* [Music Generator](https://www.musicwave.ai) — Create custom tracks
 * [Lyrics Generator](../tools/lyrics-generator.md) — For sung intro themes
 * [Stem Splitter](../tools/stem-splitter.md) — Customize existing music
 * [BPM Finder](../tools/bpm-key-finder.md) — Match tempo across episodes
@@ -220,4 +220,4 @@ This 25-piece library covers most episodes without generating new music every ti
 
 Generate your podcast's intro theme in 5 minutes.
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)

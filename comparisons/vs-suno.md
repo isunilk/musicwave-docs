@@ -33,7 +33,7 @@ If you're choosing between MusicWave and Suno for AI music generation, this comp
 | Starter | Mid-range | $10/mo |
 | Pro | Mid-range | $30/mo |
 
-Check current MusicWave pricing at [musicwave.ai/pricing](https://musicwave.ai). Pricing for both platforms changes frequently.
+Check current MusicWave pricing at [musicwave.ai/pricing](https://www.musicwave.ai). Pricing for both platforms changes frequently.
 
 ## Output quality
 
@@ -149,11 +149,11 @@ Both allow commercial use. The decision depends on your tool needs, not licensin
 
 ## Try MusicWave free
 
-The best way to compare is to try both. Download Suno separately, then [sign up for MusicWave free](https://musicwave.ai) to compare on your own use cases.
+The best way to compare is to try both. Download Suno separately, then [sign up for MusicWave free](https://www.musicwave.ai) to compare on your own use cases.
 
 ## Related comparisons
 
 * [MusicWave vs Udio](vs-udio.md)
 * [MusicWave vs Riffusion](vs-riffusion.md)
 
-[Try MusicWave free →](https://musicwave.ai)
+[Try MusicWave free →](https://www.musicwave.ai)
